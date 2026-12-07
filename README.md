@@ -155,6 +155,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [imgutils](https://github.com/deepghs/imgutils) - Image processing library with various anime-style image processing models. [English]
 - [MangaCraft](https://github.com/lllyasviel/MangaCraft) - Semi-automatic manga colorization. [English]
 - [mangaEditor](http://moeka.me/mangaEditor/) - Edit manga and translate it online. [中文]
+- [OmniShotCut](https://github.com/UVA-Computer-Vision-Lab/OmniShotCut) - Shot boundary detection for anime and any other video, covering hard cuts, gradual transitions and sudden jumps (NeurIPS 2026). [English]
 - [Overmix](https://github.com/spillerrec/Overmix) - Automatic anime screenshot stitching in high quality. [English]
 - [PaintsChainer](https://github.com/pfnet/PaintsChainer) - Line drawing colorization using chainer. [English]
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Practical Algorithms for General Image/Video Restoration. [English/中文]
