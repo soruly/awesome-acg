@@ -151,6 +151,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [APISR](https://github.com/Kiteretsu77/APISR) - APISR: Anime Production Inspired Real-World Anime Super-Resolution (CVPR 2024). [English]
 - [cgCompress](https://github.com/spillerrec/cgCompress) - Compression tool tailored for Visual Novel CGs. [English]
 - [DeepCreamPy](https://github.com/deeppomf/DeepCreamPy) - Decensoring hentai with deep neural networks. [English]
+- [gpt-anime-denoise](https://github.com/CXP-2024/gpt-anime-denoise) - Removes the GPT-flavoured noise (fish-scale texture, fragmented detail and shading) from anime images. [中文]
 - [hoshizora](https://github.com/BlueCocoa/hoshizora) - Merge two image by alpha channel to get displayed respectively on white/black background. [English]
 - [imgutils](https://github.com/deepghs/imgutils) - Image processing library with various anime-style image processing models. [English]
 - [MangaCraft](https://github.com/lllyasviel/MangaCraft) - Semi-automatic manga colorization. [English]
