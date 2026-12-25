@@ -201,6 +201,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [Amadeus](https://github.com/Yink/Amadeus) - A side project that aims to replicate the Amadeus App shown in Steins;Gate 0. [English]
 - [Atarashii](https://github.com/AnimeNeko/Atarashii) - Android client for [MyAnimeList](http://myanimelist.net/). [English]
 - [EhViewer](https://github.com/seven332/EhViewer) - Unofficial E-Hentai Application for Android. [中文]
+- [KiokuYomi](https://kiokuyomi.com/en/) - Freemium manga reader for iOS and iPadOS with local files, custom sources, OPDS, and optional AI translation and colorization. [English/中文/日本語]
 - [KonaBot](https://github.com/hkalexling/KonaBot-iOS) - iOS client for [konachan.net](http://konachan.net). [English]
 - [LNReader-Android](https://github.com/calvinaquino/LNReader-Android) - Light novel reader for android. [English]
 - [Mihon](https://github.com/mihonapp/mihon) - Free and open source manga reader for Android. [English]
