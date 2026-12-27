@@ -70,7 +70,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [AniDB API](https://wiki.anidb.net/w/API) - Official API for [AniDB](https://anidb.net/). [English]
 - [Anilist APIv2](https://github.com/AniList/ApiV2-GraphQL-Docs) - Official API for [Anilist](https://anilist.co/). [English]
 - [Atarashii API](https://bitbucket.org/animeneko/atarashii-api) - Unofficial API for [MyAnimeList](http://myanimelist.net/). [English]
-- [Hoshika API](https://hoshika.app/developers/api) - Official API for [Hoshika](https://hoshika.app/). Maps ids between MyAnimeList, AniList, Kitsu, TMDB, IMDb and Bangumi. [English]
+- [Hoshika API](https://hoshika.app/developers/api) - Official API for [Hoshika](https://hoshika.app/). Maps Hoshika ids to and from MyAnimeList, AniList, Kitsu, TMDB, IMDb and Bangumi. [English]
 - [Jikan API](https://jikan.moe) - Unofficial API for [MyAnimeList](https://myanimelist.net/). [English]
 - [MyAnimeList APIv2](https://myanimelist.net/apiconfig/references/api/v2) - Official API for [MyAnimeList](https://myanimelist.net/). [English]
 
