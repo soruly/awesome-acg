@@ -156,6 +156,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [imgutils](https://github.com/deepghs/imgutils) - Image processing library with various anime-style image processing models. [English]
 - [MangaCraft](https://github.com/lllyasviel/MangaCraft) - Semi-automatic manga colorization. [English]
 - [mangaEditor](http://moeka.me/mangaEditor/) - Edit manga and translate it online. [中文]
+- [MangaTranslate](https://www.mangatranslate.com) - AI manga, manhwa, and comic translator for 100+ languages with vertical OCR, bubble cleanup, screentone-safe typesetting, browser extensions, and REST/MCP API. [English/日本語/中文/한국어]
 - [Overmix](https://github.com/spillerrec/Overmix) - Automatic anime screenshot stitching in high quality. [English]
 - [PaintsChainer](https://github.com/pfnet/PaintsChainer) - Line drawing colorization using chainer. [English]
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Practical Algorithms for General Image/Video Restoration. [English/中文]
