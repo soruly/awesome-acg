@@ -70,6 +70,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [AniDB API](https://wiki.anidb.net/w/API) - Official API for [AniDB](https://anidb.net/). [English]
 - [Anilist APIv2](https://github.com/AniList/ApiV2-GraphQL-Docs) - Official API for [Anilist](https://anilist.co/). [English]
 - [Atarashii API](https://bitbucket.org/animeneko/atarashii-api) - Unofficial API for [MyAnimeList](http://myanimelist.net/). [English]
+- [Hoshika API](https://hoshika.app/developers/api) - Official API for [Hoshika](https://hoshika.app/). Maps Hoshika ids to and from MyAnimeList, AniList, Kitsu, TMDB, IMDb and Bangumi. [English]
 - [Jikan API](https://jikan.moe) - Unofficial API for [MyAnimeList](https://myanimelist.net/). [English]
 - [MyAnimeList APIv2](https://myanimelist.net/apiconfig/references/api/v2) - Official API for [MyAnimeList](https://myanimelist.net/). [English]
 
@@ -251,6 +252,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [awesome-bangumi](https://github.com/jokester/awesome-bangumi) - Collection of [bangumi.tv](http://bangumi.tv) related projects. [中文]
 - [Bangumi scripts](https://github.com/bangumi/scripts) - Collection of user scripts for [bangumi.tv](http://bangumi.tv). [中文]
 - [Deneb](https://github.com/lordfriend/Deneb) - Web client for [Albireo](https://github.com/lordfriend/Albireo). [English]
+- [Hoshika](https://hoshika.app) - Free anime and manga tracker and database with where to watch by country, release calendar, and MyAnimeList / AniList import. [English/Español/Français/Deutsch/Português/日本語/中文]
 - [japari-pedia](https://github.com/miyaoka/japari-pedia) - Chrome extension that turns Wikipedia into Japari-Library. [English]
 - [kalidoface](https://github.com/yeemachine/kalidoface) - Face and Body Tracking for Live2D / 3D models on the web. [English]
 - [KarasamaEgg](https://github.com/ClassicOldSong/KarasamaEgg) - KarasamaEgg dynamic wallpaper for WallpaperEngine. [English]
