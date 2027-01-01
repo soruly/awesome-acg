@@ -274,6 +274,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [AIRI](https://github.com/moeru-ai/airi) - A soul container of AI waifu / virtual characters to bring them into our world. [English/中文/日本語]
 - [AnimeEffects](https://github.com/hidefuku/AnimeEffects) - 2D Animation Tool. [English]
 - [Anime-Girls-Holding-Programming-Books](https://github.com/laynH/Anime-Girls-Holding-Programming-Books) - Anime Girls Holding Programming Books. [English]
+- [character-3d](https://github.com/CheshireMew/character-3d) - Give your AI assistant a character illustration and get a 3D model you can edit in Blender. [中文/English/日本語]
 - [ChatdollKit](https://github.com/uezo/ChatdollKit) - ChatdollKit enables you to make your 3D model into a chatbot. [English/日本語]
 - [guide.encode.moe](https://github.com/Irrational-Encoding-Wizardry/guide.encode.moe) - A anime RIPPER manual. [English]
 - [HairDeck](https://github.com/hyz317/HairDeck) - Animation-Ready Stylized Hair Cards from a Single Image. [English/中文/日本語]
